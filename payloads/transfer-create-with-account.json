@@ -1,0 +1,15 @@
+{
+  "amount": 50000,
+  "recipientId": 916,
+  "bankAccount": {
+    "bank": "001",
+    "agency": "1233",
+    "account": "12345-6",
+    "accountType": "checking",
+    "ownerName": "Destinatário Teste",
+    "ownerDocument": {
+      "type": "cnpj",
+      "number": "60572883000136"
+    }
+  }
+}

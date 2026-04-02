@@ -1,0 +1,11 @@
+{
+  "bank": "341",
+  "agency": "9875",
+  "account": "54321-0",
+  "accountType": "savings",
+  "ownerName": "Empresa Teste Ltda",
+  "ownerDocument": {
+    "type": "cnpj",
+    "number": "60572883000136"
+  }
+}

@@ -1,0 +1,27 @@
+{
+    "name": "paybeehive/beehivehub-sdk-runner-php",
+    "description": "Interactive CLI runner for testing the BeehiveHub PHP SDK",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "paybeehive/beehivehub-php-sdk": "@dev",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../beehivehub-php-sdk"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "BeehiveHub\\Runner\\": "src/"
+        }
+    },
+    "scripts": {
+        "start": "php run.php"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
