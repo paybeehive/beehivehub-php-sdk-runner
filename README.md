@@ -109,6 +109,12 @@ payloads/
 
 As respostas da API são salvas automaticamente em `output/` no formato JSON.
 
+## Testes
+
+```bash
+vendor/bin/phpunit
+```
+
 ## Licença
 
 MIT
