@@ -6,6 +6,26 @@ namespace BeehiveHub\Runner;
 
 class InputHelper
 {
+    /** @var resource|null */
+    private static mixed $stream = null;
+
+    /** @param resource $stream */
+    public static function setStream(mixed $stream): void
+    {
+        self::$stream = $stream;
+    }
+
+    public static function resetStream(): void
+    {
+        self::$stream = null;
+    }
+
+    private static function readLine(): string
+    {
+        $raw = fgets(self::$stream ?? STDIN);
+        return trim($raw === false ? '' : $raw);
+    }
+
     public static function select(string $message, array $choices): string
     {
         echo "\n{$message}\n";
@@ -16,8 +36,7 @@ class InputHelper
 
         while (true) {
             echo "\nEscolha: ";
-            $raw   = fgets(STDIN);
-            $input = trim($raw === false ? '' : $raw);
+            $input = self::readLine();
 
             if (array_key_exists($input, $choices)) {
                 return $input;
@@ -31,8 +50,7 @@ class InputHelper
     {
         while (true) {
             echo "{$message}: ";
-            $raw   = fgets(STDIN);
-            $input = trim($raw === false ? '' : $raw);
+            $input = self::readLine();
 
             if (!$required || $input !== '') {
                 return $input;
@@ -46,8 +64,7 @@ class InputHelper
     {
         while (true) {
             echo "{$message}: ";
-            $raw   = fgets(STDIN);
-            $input = trim($raw === false ? '' : $raw);
+            $input = self::readLine();
 
             if ($input === '' && !$required) {
                 return null;
@@ -64,8 +81,7 @@ class InputHelper
     public static function confirm(string $message): bool
     {
         echo "{$message} [s/n]: ";
-        $raw   = fgets(STDIN);
-        $input = strtolower(trim($raw === false ? '' : $raw));
+        $input = strtolower(self::readLine());
 
         return $input === 's' || $input === 'sim' || $input === 'y' || $input === 'yes';
     }
@@ -73,6 +89,6 @@ class InputHelper
     public static function pause(): void
     {
         echo "\nPressione ENTER para continuar...";
-        fgets(STDIN);
+        self::readLine();
     }
 }

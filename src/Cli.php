@@ -19,12 +19,12 @@ class Cli
     private BeehiveHubClient $beehive;
     private string $environment;
 
-    public function __construct()
+    public function __construct(?BeehiveHubClient $client = null)
     {
         $key               = $_ENV['BEEHIVE_SECRET_KEY'] ?? '';
         $this->environment = $_ENV['BEEHIVE_ENVIRONMENT'] ?? 'production';
 
-        $this->beehive = new BeehiveHubClient($key, [
+        $this->beehive = $client ?? new BeehiveHubClient($key, [
             'environment' => $this->environment,
         ]);
     }
@@ -48,7 +48,8 @@ class Cli
 
             if ($choice === '0') {
                 echo "\n👋 Até logo!\n\n";
-                exit(0);
+                $this->terminate(0);
+                return;
             }
 
             $loop = true;
@@ -69,12 +70,17 @@ class Cli
         }
     }
 
-    private function printHeader(): void
+    public function printHeader(): void
     {
         echo "\n";
         echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n";
         echo "🐝 Beehive Hub SDK Runner (PHP)\n";
         echo "🌐 Environment: " . strtoupper($this->environment) . "\n";
         echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n";
+    }
+
+    protected function terminate(int $code): void
+    {
+        exit($code);
     }
 }

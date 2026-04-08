@@ -31,3 +31,4 @@ Thumbs.db
 # PHPUnit
 .phpunit.result.cache
 /coverage/
+coverage.xml

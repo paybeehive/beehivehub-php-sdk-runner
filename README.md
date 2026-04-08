@@ -4,7 +4,7 @@ CLI interativo para testar e validar o [Beehive Hub PHP SDK](https://github.com/
 
 ## Requisitos
 
-- PHP 8.1 ou superior
+- PHP 8.2 ou superior
 - Extensões `curl` e `json` habilitadas
 - Composer
 
@@ -13,7 +13,7 @@ CLI interativo para testar e validar o [Beehive Hub PHP SDK](https://github.com/
 Se você ainda não tem PHP instalado, as opções mais simples para Windows são:
 
 | Opção | Indicado para | Link |
-|---|---|---|
+| --- | --- | --- |
 | **Laragon** (recomendado) | Windows — já inclui PHP, Composer e terminal integrado | [laragon.org](https://laragon.org/download) |
 | XAMPP | Windows/Mac/Linux | [apachefriends.org](https://www.apachefriends.org) |
 | PHP puro | Qualquer OS | [php.net/downloads](https://www.php.net/downloads) |
@@ -55,7 +55,7 @@ php run.php
 
 O menu interativo vai aparecer:
 
-```
+```text
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 🐝 Beehive Hub SDK Runner (PHP)
 🌐 Environment: SANDBOX
@@ -76,7 +76,7 @@ Escolha um recurso:
 ## Recursos disponíveis
 
 | Recurso | Operações |
-|---|---|
+| --- | --- |
 | Transactions | Listar, buscar, criar, estornar, atualizar entrega |
 | Customers | Listar, buscar, criar |
 | Payment Links | Listar, buscar, criar, atualizar, excluir |
@@ -90,7 +90,7 @@ Escolha um recurso:
 
 As operações de `create` e `update` carregam automaticamente os arquivos da pasta `payloads/`. Edite-os antes de rodar para customizar os dados:
 
-```
+```text
 payloads/
 ├── transaction-create.json
 ├── customer-create.json

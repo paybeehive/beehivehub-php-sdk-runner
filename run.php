@@ -12,7 +12,12 @@ use Dotenv\Dotenv;
 $dotenv = Dotenv::createImmutable(__DIR__);
 $dotenv->load();
 
-CheckEnv::validate();
+try {
+    CheckEnv::validate();
+} catch (\RuntimeException $e) {
+    echo $e->getMessage() . "\n";
+    exit(1);
+}
 
 $cli = new Cli();
 $cli->run();
