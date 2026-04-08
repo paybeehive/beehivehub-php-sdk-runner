@@ -10,10 +10,24 @@ use PHPUnit\Framework\TestCase;
 class CheckEnvTest extends TestCase
 {
     private string $envPath;
+    private bool $createdEnv = false;
 
     protected function setUp(): void
     {
         $this->envPath = __DIR__ . '/../.env';
+
+        if (!file_exists($this->envPath)) {
+            file_put_contents($this->envPath, '');
+            $this->createdEnv = true;
+        }
+    }
+
+    protected function tearDown(): void
+    {
+        if ($this->createdEnv && file_exists($this->envPath)) {
+            unlink($this->envPath);
+            $this->createdEnv = false;
+        }
     }
 
     public function test_throws_when_env_file_missing(): void
