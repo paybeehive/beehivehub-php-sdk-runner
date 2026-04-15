@@ -4,18 +4,19 @@
     "type": "cnpj",
     "number": "58593776000142"
   },
-  "bankAccount": {
-    "bank": "001",
-    "agency": "1234",
-    "account": "12345-6",
-    "accountType": "checking",
-    "ownerName": "Recebedor Teste Ltda",
-    "ownerDocument": {
-      "type": "cnpj",
-      "number": "58593776000142"
-    }
+  "transferSettings": {
+    "transferEnabled": true,
+    "automaticAnticipationEnabled": false,
+    "anticipatableVolumePercentage": 100
   },
-  "transferEnabled": true,
-  "anticipationEnabled": true,
-  "anticipationVolumePercentage": 100
+  "bankAccount": {
+    "bankCode": "001",
+    "agencyNumber": "1234",
+    "accountNumber": "12345",
+    "accountDigit": "6",
+    "type": "conta_corrente",
+    "legalName": "Recebedor Teste Ltda",
+    "documentNumber": "58593776000142",
+    "documentType": "cnpj"
+  }
 }

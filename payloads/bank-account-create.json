@@ -1,11 +1,10 @@
 {
-  "bank": "341",
-  "agency": "9875",
-  "account": "54321-0",
-  "accountType": "savings",
-  "ownerName": "Empresa Teste Ltda",
-  "ownerDocument": {
-    "type": "cnpj",
-    "number": "60572883000136"
-  }
+  "bankCode": "341",
+  "agencyNumber": "9875",
+  "accountNumber": "54321",
+  "accountDigit": "0",
+  "type": "conta_poupanca",
+  "legalName": "Empresa Teste Ltda",
+  "documentNumber": "60572883000136",
+  "documentType": "cnpj"
 }

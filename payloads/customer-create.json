@@ -1,18 +1,19 @@
 {
   "name": "Maria Santos",
   "email": "maria.teste4@example.com",
-  "phone": "11988888888",
   "document": {
     "type": "cpf",
     "number": "98765432100"
   },
+  "phone": "11988888888",
   "address": {
-    "street": "Av. Paulista",
-    "streetNumber": "1000",
-    "neighborhood": "Bela Vista",
-    "zipCode": "01310100",
+    "street": "Rua Teste",
+    "streetNumber": "456",
+    "complement": "Apto 101",
+    "neighborhood": "Jardins",
+    "zipCode": "01234567",
     "city": "São Paulo",
     "state": "SP",
-    "country": "BR"
+    "country": "br"
   }
 }

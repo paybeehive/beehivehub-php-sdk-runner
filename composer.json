@@ -5,7 +5,7 @@
     "license": "MIT",
     "require": {
         "php": ">=8.2",
-        "paybeehive/beehivehub-php-sdk": "^1.0.0",
+        "paybeehive/beehivehub-php-sdk": "^1.0.2",
         "vlucas/phpdotenv": "^5.6"
     },
     "require-dev": {
