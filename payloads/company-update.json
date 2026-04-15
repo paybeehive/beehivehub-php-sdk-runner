@@ -1,9 +1,12 @@
 {
-  "businessName": "Beehive Hub",
-  "averageRevenue": 1000000,
-  "averageTicket": 10050,
-  "productType": "Produtos físicos",
-  "website": "https://www.meusite.com.br",
-  "phone": "11999999999",
-  "email": "contato@meusite.com.br"
+  "invoiceDescriptor": "Beehive Hub",
+  "details": {
+    "averageRevenue": 10000.0,
+    "averageTicket": 100.50,
+    "physicalProducts": true,
+    "productsDescription": "Produtos físicos",
+    "siteUrl": "https://www.meusite.com.br",
+    "phone": "11999999999",
+    "email": "contato@meusite.com.br"
+  }
 }

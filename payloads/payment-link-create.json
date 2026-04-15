@@ -1,12 +1,17 @@
 {
   "title": "Novo Link de Pagamento",
   "amount": 1000,
-  "collectAddress": true,
-  "collectPhone": true,
-  "paymentMethods": {
-    "boleto": true,
-    "pix": false,
-    "creditCard": false,
-    "debitCard": false
+  "settings": {
+    "defaultPaymentMethod": "pix",
+    "requestAddress": false,
+    "requestPhone": false,
+    "traceable": false,
+    "boleto": { "enabled": false, "expiresInDays": 3 },
+    "pix": { "enabled": true, "expiresInDays": 1 },
+    "card": {
+      "enabled": false,
+      "freeInstallments": 1,
+      "maxInstallments": 12
+    }
   }
 }

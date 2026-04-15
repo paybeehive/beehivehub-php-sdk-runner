@@ -3,30 +3,35 @@
   "paymentMethod": "pix",
   "customer": {
     "name": "João Silva",
-    "email": "joao.teste@example.com",
-    "phone": "11999999999",
+    "email": "joao.test@example.com",
     "document": {
       "type": "cpf",
       "number": "00000000191"
+    },
+    "phone": "11999999999"
+  },
+  "shipping": {
+    "fee": 1000,
+    "address": {
+      "street": "Rua Exemplo",
+      "streetNumber": "123",
+      "neighborhood": "Centro",
+      "zipCode": "01234567",
+      "city": "São Paulo",
+      "state": "SP",
+      "country": "br"
     }
   },
   "items": [
     {
       "title": "Produto Teste",
+      "unitPrice": 10000,
       "quantity": 1,
-      "unitPrice": 9000
+      "tangible": true
     }
   ],
-  "shipping": {
-    "fee": 1000,
-    "address": {
-      "street": "Rua Teste",
-      "streetNumber": "123",
-      "neighborhood": "Centro",
-      "zipCode": "01310100",
-      "city": "São Paulo",
-      "state": "SP",
-      "country": "BR"
-    }
+  "postbackUrl": "https://example.com/webhook",
+  "metadata": {
+    "orderId": "1234567890"
   }
 }
